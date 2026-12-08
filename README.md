@@ -1,3 +1,33 @@
+<!-- TALINO-PREMIUM-START -->
+<p align="center">
+  <img src="assets/profile-premium/banner.svg" alt="Thiago de Abreu Lino | Software Engineer" width="100%" />
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&amp;size=23&amp;duration=3200&amp;pause=1000&amp;color=39B99E&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Engenharia+de+Software;Desenvolvimento+Full+Stack;Automa%C3%A7%C3%A3o+e+APIs;Intelig%C3%AAncia+Artificial;Construindo+solu%C3%A7%C3%B5es+tecnol%C3%B3gicas" alt="Engenharia de Software, Full Stack, Automação, APIs e IA" />
+</p>
+<p align="center">Ciência da Computação | Gestão de TI</p>
+<p align="center"><img src="assets/profile-premium/stack.svg" alt="Python, C# .NET, React, TypeScript, FastAPI" width="520" /></p>
+
+### Projetos em destaque
+
+<p align="center">
+  <a href="https://github.com/talino/SYGMA-ERP-Industrial"><img src="assets/profile-premium/sygma.svg" alt="SYGMA ERP Industrial" width="48%" /></a>
+  <a href="https://github.com/talino/LinoX"><img src="assets/profile-premium/linox.svg" alt="LinoX Enterprise" width="48%" /></a>
+</p>
+
+### Contribution Animation
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/talino/talino/profile-arcade/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/talino/talino/profile-arcade/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man: gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/talino/talino/profile-arcade/pacman-contribution-graph.svg" />
+</picture>
+
+<sub>Gráfico atualizado pelo GitHub Actions · <a href="https://github.com/abozanona/pacman-contribution-graph">Pac-Man Contribution Graph</a></sub>
+
+---
+<!-- TALINO-PREMIUM-END -->
+
 # Olá, eu sou Thiago de Abreu Lino 👋
 
 **Software Engineer | Desenvolvimento de Software | Automação | Inteligência Artificial**
@@ -98,3 +128,4 @@ Tenho interesse em trocar experiências sobre engenharia de software, automaçã
 ## GitHub Contribution Snake
 
 ![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
+
