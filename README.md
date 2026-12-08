@@ -94,3 +94,7 @@ Tenho interesse em trocar experiências sobre engenharia de software, automaçã
 ---
 
 *Tecnologia com propósito: aprender continuamente, construir soluções e evoluir a cada projeto.*
+
+## GitHub Contribution Snake
+
+![Snake animation](https://github.com/LuigiGF/LuigiGF/blob/output/github-contribution-grid-snake.svg)
